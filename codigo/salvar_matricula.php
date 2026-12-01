@@ -19,4 +19,6 @@ $sql = "UPDATE matriculas SET data_matricula='$data_matricula', status_matricula
 mysqli_query($conexao, $sql);
 }
 header("Location: form_matricula.php");
+
+ <link rel="stylesheet" href="style.css">
 ?>

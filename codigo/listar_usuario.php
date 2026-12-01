@@ -6,6 +6,7 @@
     <title>Document</title>
 </head>
 <body>
+     <link rel="stylesheet" href="style.css">
     <?php
 require_once "conexao.php";
 $sql = "SELECT * FROM usuarios";

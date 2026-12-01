@@ -4,8 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Document</title>
+
 </head>
 <body>
+     <link rel="stylesheet" href="style.css">
 <?php
 require_once "conexao.php";
 
@@ -20,7 +22,7 @@ if (isset($_GET['id'])) {
 $id = $_GET['id'];
 $sql = "SELECT * FROM matriculas WHERE idmatriculas = $id";
 $resultado = mysqli_query($conexao, $sql);
-$linha = mysqli_fetch_assoc($resultado);
+$linha = mysqli_fetch_array($resultado);
 $data_matricula = $linha['data_matricula'];
 $status_matricula = $linha['status_matricula'];
 $nota_final = $linha['nota_final'];
@@ -36,12 +38,13 @@ $cursos = mysqli_query($conexao, "SELECT * FROM cursos");
 <input type="hidden" name="id" value="<?php echo $id; ?>">
 Usuario: <br>
 <select name="idusuarios">
-<?php while ($u = mysqli_fetch_assoc($usuarios)) { ?>
+<?php while ($u = mysqli_fetch_array($usuarios)) { ?>
 <option value="<?php echo $u['idusuarios']; ?>" <?php if ($u['idusuarios'] == $idusuarios_sel) echo "selected"; ?>><?php echo $u['nome']; ?></option>
 <?php } ?>
 </select> <br><br>
 Curso: <br>
 <select name="idcursos">
+
 <?php while ($c = mysqli_fetch_array($cursos)) { ?>
 <option value="<?php echo $c['idcursos']; ?>" <?php if ($c['idcursos'] == $idcursos_sel) echo "selected"; ?>><?php echo $c['titulo']; ?></option>
 <?php } ?>

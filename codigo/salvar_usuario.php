@@ -19,4 +19,6 @@ $sql = "UPDATE usuarios SET nome='$nome', email='$email', senha='$senha', tipo='
 mysqli_query($conexao, $sql);
 }
 header("Location: form_usuario.php");
+
+ <link rel="stylesheet" href="style.css">
 ?>

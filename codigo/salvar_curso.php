@@ -11,4 +11,6 @@ $sql = "INSERT INTO cursos (titulo, preco, carga_horaria, nota) VALUES ('$titulo
 mysqli_query($conexao, $sql);
 
 header("Location: form_curso.php");
+
+ <link rel="stylesheet" href="style.css">
 ?>
