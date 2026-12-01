@@ -1,15 +1,14 @@
 <?php
 require_once "conexao.php";
 
-$preco = $_GET['preco'];
-$carga_horaria= $_GET['carga_horaria'];
-$descricao = $_GET['descricao'];
-$titulo = $_GET['titulo'];
+$titulo = $_POST['titulo'];
+$preco = $_POST['preco'];
+$carga_horaria = $_POST['carga_horaria'];
+$nota = $_POST['nota'];
 
-$sql = "INSERT INTO curso (preco, carga_horaria, descricao, titulo) VALUES (?,?,?,?)";
+$sql = "INSERT INTO cursos (titulo, preco, carga_horaria, nota) VALUES ('$titulo', '$preco', '$carga_horaria', '$nota')";
 
-$comando = mysqli_prepare($conexao, $sql);
-mysqli_stmt_bind_param($comando, "iiss", $preco, $carga_horaria, $descricao, $titulo);
-mysqli_stmt_execute($comando);
+mysqli_query($conexao, $sql);
 
-header("Location: index.php");
+header("Location: form_curso.php");
+?>

@@ -12,6 +12,12 @@
         <li><a href="form_curso.php">Cadastro de Curso</a></li>
         <li><a href="form_matricula.php">Cadastro de Matriculas</a></li>
         <li><a href="form_usuario.php">Cadastro de Usuarios</a></li>
+        <li><a href="listar_usuario.php">listar de Usuarios</a></li>
+        <li><a href="listar_curso.php">listar de curso</a></li>
+        <li><a href="listar_matricula.php">listar de matricula</a></li>
+
+
+
     </ul>
 </body>
 

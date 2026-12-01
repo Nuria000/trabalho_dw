@@ -1,17 +1,22 @@
 <?php
 require_once "conexao.php";
 
-$data_matricula = $_GET['data_matricula'];
-$status_matricula = $_GET['status_matricula'];
-$nota_final = $_GET['nota_final'];
-$idusuario = $_GET['idusuario'];
-$idcurso = $_GET['idcurso'];
+$id = $_POST['id'];
+$idusuarios = $_POST['idusuarios'];
+$idcursos = $_POST['idcursos'];
+$data_matricula = $_POST['data_matricula'];
+$status_matricula = $_POST['status_matricula'];
+$nota_final = $_POST['nota_final'];
+$foto = $_FILES['foto']['name'];
 
+move_uploaded_file($_FILES['foto']['tmp_name'], "imagem_matricula/" . $foto);
 
-$sql = "INSERT INTO matricula (data_matricula, status_matricula, nota_final, idusuario, idcurso) VALUES (?,?,?,?)";
-
-$comando = mysqli_prepare($conexao, $sql);
-mysqli_stmt_bind_param($comando, "isdii", $data_matricula, $status_matricula, $nota_final, $idusuario $idcurso);
-mysqli_stmt_execute($comando);
-
-header("Location: index.php");
+if ($id == 0) {
+$sql = "INSERT INTO matriculas (data_matricula, status_matricula, nota_final, idusuarios, idcursos, foto) VALUES ('$data_matricula', '$status_matricula', '$nota_final', '$idusuarios', '$idcursos', '$foto')";
+mysqli_query($conexao, $sql);
+} else {
+$sql = "UPDATE matriculas SET data_matricula='$data_matricula', status_matricula='$status_matricula', nota_final='$nota_final', idusuarios='$idusuarios', idcursos='$idcursos', foto='$foto' WHERE idmatriculas=$id";
+mysqli_query($conexao, $sql);
+}
+header("Location: form_matricula.php");
+?>
