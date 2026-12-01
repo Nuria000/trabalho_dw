@@ -22,7 +22,7 @@ $resultado = mysqli_query($conexao, $sql);
 <td>Interesses</td>
 <td>Ações</td>
 </tr>
-<?php while($u = mysqli_fetch_assoc($resultado)) { ?>
+<?php while($u = mysqli_fetch_array($resultado)) { ?>
 <tr>
 <td><img src="imagem_usuario/<?php echo $u['foto']; ?>" width="80"></td>
 <td><?php echo $u['nome']; ?></td>
@@ -31,7 +31,7 @@ $resultado = mysqli_query($conexao, $sql);
 <td><?php echo $u['interesses']; ?></td>
 <td>
 <a href="form_usuario.php?id=<?php echo $u['idusuarios']; ?>">Editar</a>
-
+<a href="excluir_usuario.php?id=<?php echo $u['idusuarios']; ?>">Excluir</a>
 </td>
 </tr>
 <?php } ?>

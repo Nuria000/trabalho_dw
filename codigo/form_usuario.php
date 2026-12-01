@@ -39,6 +39,7 @@ Tipo: <br>
 Interesses: <br>
 <input type="checkbox" name="interesses[]" value="musica"> Musica
 <input type="checkbox" name="interesses[]" value="esporte"> Esporte
+<input type="checkbox" name="interesses[]" value="robótica"> robótica
 <input type="checkbox" name="interesses[]" value="leitura"> Leitura <br><br>
 Foto: <br>
 <input type="file" name="foto"> <br><br>

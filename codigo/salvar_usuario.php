@@ -18,7 +18,7 @@ mysqli_query($conexao, $sql);
 $sql = "UPDATE usuarios SET nome='$nome', email='$email', senha='$senha', tipo='$tipo', interesses='$interesses', foto='$foto' WHERE idusuarios=$id";
 mysqli_query($conexao, $sql);
 }
-header("Location: form_usuario.php");
+header("Location: listar_usuario.php");
 
- <link rel="stylesheet" href="style.css">
 ?>
+ <link rel="stylesheet" href="style.css">
