@@ -36,11 +36,14 @@ Senha: <br>
 <input type="text" name="senha"> <br><br>
 Tipo: <br>
 <input type="text" name="tipo" value="<?php echo $tipo; ?>"> <br><br>
-Interesses: <br>
-<input type="checkbox" name="interesses[]" value="musica"> Musica
-<input type="checkbox" name="interesses[]" value="esporte"> Esporte
-<input type="checkbox" name="interesses[]" value="robótica"> robótica
-<input type="checkbox" name="interesses[]" value="leitura"> Leitura <br><br>
+Interesses:<br>
+<label class="azul"><input type="checkbox" name="interesses[]" value="Musica"> Musica</label><br>
+
+<label class="roxo"><input type="checkbox" name="interesses[]" value="Esporte"> Esporte</label><br>
+
+<label class="verde"><input type="checkbox" name="interesses[]" value="Robótica"> Robótica</label><br>
+
+<label class="rosa"><input type="checkbox" name="interesses[]" value="Leitura"> Leitura</label><br><br>
 Foto: <br>
 <input type="file" name="foto"> <br><br>
 

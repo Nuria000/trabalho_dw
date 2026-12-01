@@ -1,54 +1,50 @@
-body {
+body{
 font-family: Arial;
-background-color: #e6d9ff;
+background: #eef6ff;
 padding: 20px;
 }
-
-h1 {
-color: #5b2a86;
+h2{
+color: #6a4fd8;
+text-align: center;
 }
-
-table {
-background-color: white;
-border-collapse: collapse;
+form{
+background: white;
+max-width: 400px;
+margin: auto;
+padding: 20px;
+border-radius: 15px;
+}
+input{
 width: 100%;
-}
-
-td, th {
-border: 1px solid #7fe3d0;
 padding: 8px;
+margin: 5px 0 12px 0;
+border: 1px solid #ccc;
+border-radius: 8px;
 }
-
-th {
-background-color: #7fe3d0;
-color: white;
-}
-
-a {
-color: #5b2a86;
-text-decoration: none;
-margin-right: 10px;
-}
-
-a:hover {
-color: #00bfa6;
-}
-
-input, select {
-padding: 8px;
-margin: 5px 0px;
-width: 300px;
-border: 1px solid #7fe3d0;
-}
-
-button {
-background-color: #5b2a86;
+input[type="submit"]{
+background: #8b7bff;
 color: white;
 border: none;
-padding: 10px;
+font-weight: bold;
 cursor: pointer;
 }
-
-button:hover {
-background-color: #00bfa6;
+label{
+padding: 4px 8px;
+border-radius: 8px;
 }
+label input{
+width: 18px;
+height: 18px;
+appearance: none;
+background: white;
+border: 2px solid #8b7bff;
+border-radius: 50%;
+margin: 0 5px 0 0;
+}
+label input:checked{
+background: #8b7bff;
+}
+.azul{ background: #bfe6ff; }
+.roxo{ background: #e3d3ff; }
+.verde{ background: #b8f2dd; }
+.rosa{ background: #ffd3e8; }

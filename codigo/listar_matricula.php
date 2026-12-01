@@ -9,7 +9,10 @@
      <link rel="stylesheet" href="style.css">
     <?php
 require_once "conexao.php";
-$sql = "SELECT * FROM matriculas";
+$sql = "SELECT m.*, u.nome, u.foto, c.titulo AS curso FROM 
+matriculas m JOIN usuarios u ON m.idusuarios = u.idusuarios
+ JOIN cursos c ON m.idcursos = c.idcursos";
+ 
 $resultado = mysqli_query($conexao, $sql);
 ?>
 <a href="form_matricula.php">Nova Matrícula</a>
