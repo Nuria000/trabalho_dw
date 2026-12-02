@@ -6,15 +6,16 @@
     <title>Document</title>
 </head>
 <body>
+     <link rel="stylesheet" href="style.css">
     <form action="verificar_login.php" method="post">
         E-mail: <br>
         <input type="text" name="email"> <br><br>
         Senha: <br>
         <input type="text" name="senha"> <br><br>
 
-        <input type="submit" value="Logar">
+        <input type="submit" value="Logar"><br><br>
 
-        <a href="form_usuario.php">Não tem conta? Crie agora!</a>
+        <a href="form_usuario.php">Não tem conta? <br><br> Crie já!</a>
     </form>
 </body>
 </html>
